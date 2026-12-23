@@ -1,0 +1,29 @@
+name: Signature check
+
+# Pull requests come from strangers, so everything in them is treated as untrusted:
+#   - pull_request, never pull_request_target, so there are no secrets and no write access here
+#   - only main is checked out; the PR's files are read through the API as data and never run
+#   - nothing from the PR is placed in a shell command; the script reads GitHub's event file
+# A PR can still edit this file in its own copy and make its own check pass. That is why the
+# owner's review is required too: never approve a signature PR that touches anything but one
+# file in signatures/.
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  signature-check:
+    name: signature-check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 -I .github/scripts/check_signature.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

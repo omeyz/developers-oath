@@ -14,8 +14,8 @@ import urllib.request
 from urllib.parse import urlsplit
 
 # Released versions and their dates. Add a line here when a new version is published.
-VERSIONS = {"1.0": datetime.date(2026, 12, 23)}
-CURRENT = "1.0"
+VERSIONS = {"1.0": datetime.date(2026, 12, 23), "1.1": datetime.date(2026, 12, 24)}
+CURRENT = "1.1"
 
 REQUIRED = {"name", "github", "oath_version", "date"}
 OPTIONAL = {"website"}

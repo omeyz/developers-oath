@@ -6,6 +6,13 @@
 
 Every version stays readable under its [release](https://github.com/omeyz/developers-oath/releases).
 
+## v1.1 (2026-12-24)
+
+The opening sentence changed. Nothing else did.
+
+- Was: “The role of the developer is becoming just as sensitive as that of the doctor or the lawyer, if not more.”
+- Now: “Like a doctor or a lawyer, a developer is let into the private parts of people’s lives.”
+
 ## v1.0 (2026-12-23)
 
 First published version.

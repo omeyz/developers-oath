@@ -26,7 +26,7 @@ That page now shows your stand-in address. It looks like `12345678+your-username
    {
      "name": "Your Name",
      "github": "your-username",
-     "oath_version": "1.0",
+     "oath_version": "1.1",
      "date": "2026-12-31",
      "website": "https://example.com"
    }
@@ -43,7 +43,7 @@ That's it. An automatic check looks at your file, and then I review it. The chec
 |---|---|
 | `name` | Your name, as you want the public to see it |
 | `github` | Your GitHub username, the same as the file name |
-| `oath_version` | The version you are signing. Today that is `1.0` |
+| `oath_version` | The version you are signing. Today that is `1.1` |
 | `date` | The day you sign, as year-month-day |
 | `website` | Optional. It must start with `https://`. If you don't want one, delete the line and the comma at the end of the line above it |
 

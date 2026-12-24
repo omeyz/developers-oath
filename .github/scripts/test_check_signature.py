@@ -8,7 +8,7 @@ import unittest
 import check_signature as cs
 
 TODAY = datetime.date(2027, 1, 10)
-GOOD = {"name": "Ada Lovelace", "github": "Ada-L", "oath_version": "1.0", "date": "2027-01-10"}
+GOOD = {"name": "Ada Lovelace", "github": "Ada-L", "oath_version": "1.1", "date": "2027-01-10"}
 PATH = "signatures/Ada-L.json"
 
 
@@ -25,6 +25,12 @@ class Signature(unittest.TestCase):
         for raw in (file(), file(website="https://example.com/a?b=c"), file(date="2027-01-11"),
                     file(name="José Ñandú"), file(name="عمر البواب"), file(name="می‌خواهم")):
             self.assertEqual(self.errors(raw), [], raw)
+
+    def test_earlier_version(self):
+        # A signature already on an earlier version stays valid; a new one has to be on the current version.
+        self.assertEqual(self.errors(file(oath_version="1.0"), new=False), [])
+        self.assertTrue(self.errors(file(oath_version="1.0"), new=True))
+        self.assertTrue(self.errors(file(date="2026-12-23")))
 
     def test_bad(self):
         cases = [

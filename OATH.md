@@ -1,8 +1,8 @@
 # A Hippocratic Oath for Developers
 
-**Version 1.0**
+**Version 1.1**
 
-The role of the developer is becoming just as sensitive as that of the doctor or the lawyer, if not more.
+Like a doctor or a lawyer, a developer is let into the private parts of people’s lives.
 
 Those professions are nearly as old as history. They’ve had centuries of scrutiny, and doctors came out of it with the Hippocratic Oath. Developers haven’t had that time.
 

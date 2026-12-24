@@ -26,6 +26,6 @@ You can withdraw your signature at any time, without giving a reason. [Here is h
 
 ## Versions
 
-The current version is **v1.0**. Published versions are frozen: any change to the wording becomes a new version, and your signature stays on the version you signed. See [CHANGELOG.md](CHANGELOG.md).
+The current version is **v1.1**. Published versions are frozen: any change to the wording becomes a new version, and your signature stays on the version you signed. See [CHANGELOG.md](CHANGELOG.md).
 
 Omar Albawab
